@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "fal": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.fal.ai/mcp-relay",
+        "--header",
+        "Authorization: Key YOUR_FAL_KEY"
+      ]
+    }
+  }
+}
